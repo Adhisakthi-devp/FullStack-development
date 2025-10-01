@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Records</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>📚 Student Record Management</h2>
+
+  <div style="text-align:center;">
+    <button onclick="window.location='add.html'">➕ Add Student</button>
+    <button onclick="fetchTopper()">🏆 Show Topper</button>
+    <button onclick="fetchAverage()">📊 Show Average</button>
+    <button onclick="fetchRanklist()">📑 Show Rank List</button>
+  </div>
+
+  <table id="studentTable">
+    <thead>
+      <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Course</th>
+        <th>LIC</th>
+        <th>Maths</th>
+        <th>Data Structures</th>
+        <th>OOPS</th>
+        <th>CE</th>
+        <th>MPMC</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
